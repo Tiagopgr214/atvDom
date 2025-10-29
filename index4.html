@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Três Quadrados Coloridos</title>
+  <style>
+    .quadrado {
+      width: 100px;
+      height: 100px;
+      background-color: gray;
+      display: inline-block;
+      margin: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div id="quadrado1" class="quadrado"></div>
+  <div id="quadrado2" class="quadrado"></div>
+  <div id="quadrado3" class="quadrado"></div>
+
+  <script>
+    // Muda as cores dos quadrados ao carregar a página
+    window.onload = function() {
+      document.getElementById("quadrado1").style.backgroundColor = "blue";
+      document.getElementById("quadrado2").style.backgroundColor = "orange";
+      document.getElementById("quadrado3").style.backgroundColor = "pink";
+    };
+  </script>
+</body>
+</html>

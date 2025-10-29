@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Divs Coloridas</title>
+  <style>
+    .container {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      margin-top: 50px;
+    }
+
+    .caixa {
+      width: 50px;
+      height: 50px;
+      background-color: gray; /* Cor inicial cinza */
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="caixa" id="caixa1"></div>
+    <div class="caixa" id="caixa2"></div>
+    <div class="caixa" id="caixa3"></div>
+    <div class="caixa" id="caixa4"></div>
+    <div class="caixa" id="caixa5"></div>
+  </div>
+
+  <script>
+    window.addEventListener('load', function() {
+      document.getElementById('caixa1').style.backgroundColor = 'red';
+      document.getElementById('caixa2').style.backgroundColor = 'orange';
+      document.getElementById('caixa3').style.backgroundColor = 'yellow';
+      document.getElementById('caixa4').style.backgroundColor = 'green';
+      document.getElementById('caixa5').style.backgroundColor = 'blue';
+    });
+  </script>
+
+</body>
+</html>

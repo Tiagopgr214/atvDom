@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Inversão de Cores</title>
+  <style>
+    .container {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      margin-top: 50px;
+    }
+
+    #circulo {
+      width: 100px;
+      height: 100px;
+      background-color: red; /* Cor inicial: vermelho */
+      border-radius: 50%;
+    }
+
+    #quadrado {
+      width: 100px;
+      height: 100px;
+      background-color: blue; /* Cor inicial: azul */
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div id="circulo"></div>
+    <div id="quadrado"></div>
+  </div>
+
+  <script>
+    window.addEventListener('load', function() {
+      document.getElementById('circulo').style.backgroundColor = 'blue';
+      document.getElementById('quadrado').style.backgroundColor = 'red';
+    });
+  </script>
+
+</body>
+</html>
+

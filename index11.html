@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Div com Parágrafo</title>
+  <style>
+    #caixa {
+      background-color: pink; /* Fundo rosa */
+      padding: 20px;
+      width: 300px;
+      margin: 50px auto;
+      border-radius: 8px;
+    }
+
+    #caixa p {
+      color: black; /* Texto preto */
+      font-size: 18px;
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="caixa">
+    <p id="texto">Este é um parágrafo dentro da div rosa.</p>
+  </div>
+
+  <script>
+    window.addEventListener('load', function() {
+      const caixa = document.getElementById('caixa');
+      const texto = document.getElementById('texto');
+
+      caixa.style.backgroundColor = 'gray';
+      texto.style.color = 'black';            
+    });
+  </script>
+
+</body>
+</html>

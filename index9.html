@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Título Dinâmico</title>
+  <style>
+    h1 {
+      color: black; /* Cor inicial do texto */
+      background-color: transparent; /* Sem fundo inicialmente */
+      text-align: center;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 id="titulo">Olá, mundo!</h1>
+
+  <script>
+    window.addEventListener('load', function() {
+      const titulo = document.getElementById('titulo');
+      titulo.style.color = 'green';         // Texto verde
+      titulo.style.backgroundColor = 'yellow'; // Fundo amarelo
+    });
+  </script>
+
+</body>
+</html>
